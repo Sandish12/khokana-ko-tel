@@ -1,87 +1,91 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Discover Khokana Ko Tel. Browse our oil products and contact us to place an order.">
-  <meta name="theme-color" content="#183b2b">
-  <title>Khokana Ko Tel | Oil Products</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khokana Ko Tel | Order oil on WhatsApp</title>
+<meta name="description" content="Order Khokana Ko Tel oil on WhatsApp. Ask about availability, prices, delivery and wholesale supply. +977 9849277004.">
+<meta name="theme-color" content="#183b2b">
+<link rel="canonical" href="https://sandish12.github.io/khokana-ko-tel/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Khokana Ko Tel">
+<meta property="og:description" content="Order oil on WhatsApp. Retail and wholesale enquiries welcome.">
+<meta property="og:url" content="https://sandish12.github.io/khokana-ko-tel/">
+<meta property="og:image" content="https://sandish12.github.io/khokana-ko-tel/share.png">
+<meta property="og:image:alt" content="Khokana Ko Tel, order on WhatsApp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Khokana Ko Tel","telephone":"+9779849277004","url":"https://sandish12.github.io/khokana-ko-tel/"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Martel:wght@800&family=Mukta:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Khokana Ko Tel home">
-      <span class="brand-mark">K</span>
-      <span>Khokana Ko Tel</span>
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="#products">Products</a>
-      <a href="#story">Our Story</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">A name rooted in tradition</p>
-        <h1>Good oil.<br><span>Honest choice.</span></h1>
-        <p class="intro">Explore the Khokana Ko Tel product range. Contact us directly for current availability, pricing and delivery details.</p>
-        <a class="button" href="#products">Explore products</a>
+<header>
+  <a class="brand" href="#home">Khokana Ko Tel</a>
+  <nav aria-label="Main">
+    <a href="#products">Products</a><a href="#story">About</a><a href="#wholesale">Wholesale</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div>
+      <h1>Khokana Ko Tel, ordered directly from us</h1>
+      <p>Choose a quantity and send your order on WhatsApp. We reply to confirm availability, price and delivery.</p>
+      <a class="button gold" href="#order" data-event="hero_order">Start your order</a>
+    </div>
+    <form class="slip" id="order" data-order="order">
+      <h2>Your order</h2>
+      <label>Product<select name="product"></select></label>
+      <div class="row">
+        <label>Quantity<input name="qty" type="number" min="1" step="1" value="1" inputmode="numeric" required></label>
+        <label>Unit<select name="unit"><option>litre</option><option>bottle</option></select></label>
       </div>
-      <div class="hero-art" role="img" aria-label="Decorative illustration of an oil bottle">
-        <div class="sun"></div><div class="bottle"><div class="bottle-neck"></div><div class="bottle-label">KHOKANA<br><small>KO TEL</small></div></div>
-        <span class="art-caption">Made to be part of your everyday kitchen</span>
-      </div>
-    </section>
+      <label>Delivery area (optional)<input name="area" autocomplete="address-level2"></label>
+      <p class="preview" aria-live="polite"></p>
+      <button class="button" type="submit">Order via WhatsApp</button>
+      <p class="small">Your order is placed only after we confirm it in WhatsApp.</p>
+    </form>
+  </section>
 
-    <section class="section" id="products">
-      <div class="section-heading">
-        <p class="eyebrow">Our selection</p>
-        <h2>Explore our products</h2>
-        <p>Product details and prices will be updated after final verification.</p>
-      </div>
-      <div class="product-grid">
-        <article class="product-card">
-          <div class="product-image placeholder"><span>Product photo</span></div>
-          <div class="product-info">
-            <p class="tag">Product 01</p>
-            <h3>Oil product</h3>
-            <p>Contact us to confirm the available size, price and current stock.</p>
-            <a class="text-link order-link" href="#contact">Ask about this product →</a>
-          </div>
-        </article>
-        <article class="product-card">
-          <div class="product-image placeholder alt"><span>Product photo</span></div>
-          <div class="product-info">
-            <p class="tag">Product 02</p>
-            <h3>Oil product</h3>
-            <p>Contact us to confirm the available size, price and current stock.</p>
-            <a class="text-link order-link" href="#contact">Ask about this product →</a>
-          </div>
-        </article>
-      </div>
-      <p class="notice">These are temporary catalogue placeholders, not confirmed product specifications.</p>
-    </section>
+  <section id="products">
+    <h2>Products</h2>
+    <div id="catalogue" class="grid"></div>
+  </section>
 
-    <section class="story" id="story">
-      <div>
-        <p class="eyebrow">Our approach</p>
-        <h2>Simple information.<br>Direct communication.</h2>
+  <section id="story" class="band">
+    <h2>About us</h2>
+    <p>Khokana Ko Tel is an oil business taking orders directly from customers. Message us to ask what is in stock and how it is supplied.</p>
+    <h2>Why order from us</h2>
+    <ul>
+      <li>You speak to the business directly.</li>
+      <li>Price and delivery charge are confirmed before you pay.</li>
+      <li>Both household orders and wholesale enquiries are welcome.</li>
+    </ul>
+  </section>
+
+  <section id="wholesale">
+    <h2>Wholesale enquiry</h2>
+    <p>For shops, restaurants and bulk buyers.</p>
+    <form class="slip" data-order="wholesale">
+      <label>Name or business<input name="name" required></label>
+      <div class="row">
+        <label>Quantity<input name="qty" type="number" min="1" value="10" inputmode="numeric" required></label>
+        <label>Unit<select name="unit"><option>litre</option><option>bottle</option></select></label>
       </div>
-      <p>We want customers to know exactly what they are ordering. Ask us about product options, pricing, availability and delivery before placing an order.</p>
-    </section>
+      <label>Delivery area<input name="area" required></label>
+      <button class="button" type="submit">Send enquiry on WhatsApp</button>
+    </form>
+  </section>
 
-    <section class="contact section" id="contact">
-      <p class="eyebrow">Get in touch</p>
-      <h2>Ready to ask or order?</h2>
-      <p>Message us on WhatsApp to check availability and place an order.</p>
-      <a class="button" href="https://wa.me/9779849277004?text=Namaste%2C%20I%20would%20like%20to%20know%20about%20Khokana%20Ko%20Tel%20products." target="_blank" rel="noopener">Message on WhatsApp</a>
-      <p class="small">Please confirm product, quantity, delivery location and total price with us before payment.</p>
-    </section>
-  </main>
-
-  <footer><span>© <span id="year"></span> Khokana Ko Tel</span><span>Product information subject to confirmation.</span></footer>
-  <script src="script.js"></script>
+  <section id="contact" class="band">
+    <h2>Contact</h2>
+    <p>WhatsApp or call <a href="tel:+9779849277004">+977 9849277004</a></p>
+    <a class="button" href="https://wa.me/9779849277004?text=Namaste%2C%20I%20have%20a%20question%20about%20Khokana%20Ko%20Tel." target="_blank" rel="noopener" data-event="contact_whatsapp">Message on WhatsApp</a>
+  </section>
+</main>
+<footer>© <span id="year"></span> Khokana Ko Tel</footer>
+<script src="products.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

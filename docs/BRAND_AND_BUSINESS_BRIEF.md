@@ -31,3 +31,7 @@ Never claim that a product cures, prevents or treats a disease. Do not invent or
 3. Confirm order contact, delivery coverage and payment options.
 4. Test the complete order process on mobile.
 5. Publish only after owner review.
+
+
+## Website (31 December 2026)
+Uses the green, cream and mustard direction above. The About text is deliberately minimal until the owner supplies the story.

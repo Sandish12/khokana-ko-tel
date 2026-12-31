@@ -33,3 +33,9 @@ Track reach, profile visits, WhatsApp clicks, enquiries, confirmed orders, avera
 - 15-second product video script.
 - WhatsApp order instruction graphic.
 - FAQ covering price, size, availability and delivery.
+
+
+## Launch steps after the site is live
+- Add the website link to the WhatsApp Business profile and social pages.
+- Create a free Google Business Profile once the address is confirmed.
+- Print a QR code of the site for bottles, receipts and shop counters.

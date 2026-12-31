@@ -38,3 +38,7 @@ Keep customer records in a private, access-controlled system. Never commit custo
 
 ## WhatsApp
 The current website uses a prefilled WhatsApp enquiry link. This is not an automated order-management integration. Confirm each order manually until a secure integration is implemented.
+
+
+## Website forms
+The order and wholesale forms only prepare a WhatsApp message. The customer must press Send. Unit (litre or bottle) is the customer's request and must be confirmed.

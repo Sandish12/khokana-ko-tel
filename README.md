@@ -1,26 +1,30 @@
 # Khokana Ko Tel
 
-A practical digital business system for the Khokana Ko Tel oil brand.
+Static website with WhatsApp ordering (+977 9849277004). No build step, no paid services.
 
-## Project status
-Initial foundation in progress. Product details, prices, certifications, production claims and delivery coverage must be verified by the owner before publication.
+## Publish (GitHub Pages)
+1. Upload these files to `main`.
+2. Settings → Pages → Deploy from a branch → `main`, `/ (root)` → Save.
+3. Expected address: https://sandish12.github.io/khokana-ko-tel/
 
-## Workspace
-- `index.html`, `styles.css`, `script.js`: mobile-first website starter.
-- `docs/BRAND_AND_BUSINESS_BRIEF.md`: positioning and verified-information rules.
-- `docs/PRODUCT_CATALOGUE.md`: product data template.
-- `docs/ORDER_WORKFLOW.md`: order handling process.
-- `docs/MARKETING_PLAN.md`: launch and content plan.
+## Add products
+Upload a photo to the top folder, then add an entry in `products.js`.
 
-## Run locally
-Open `index.html` in a browser. No build tools or paid services are required for this starter.
+## Technical decisions
+- Plain HTML, CSS and JavaScript; product data kept in `products.js`.
+- WhatsApp click-to-chat only. The website does not receive or process orders.
+- `window.dataLayer` collects click events; no analytics service is connected.
+- No product names, prices or claims are published until the owner confirms them.
 
-## Before public launch
-1. Confirm product names, sizes, prices and stock.
-2. Add approved product photographs.
-3. Confirm delivery areas, fees and payment methods.
-4. Review all claims and contact details.
-5. Test WhatsApp ordering on a phone.
+## Status
+Done: storefront, order and wholesale forms, SEO and sharing tags, local mobile and desktop tests.
+Pending: deployment, live test on a real phone, product details and photos.
 
-## Privacy and security
-Do not commit customer personal information, passwords, API keys or private business records.
+## Needed from the owner
+- Product names, oil type, pack sizes, prices, stock
+- Real product photos
+- Our Story facts (who, where, since when, how the oil is made)
+- Delivery areas, charges, payment methods
+- Wholesale minimum, business address (for local search), food registration if any
+
+Never commit customer information or passwords.

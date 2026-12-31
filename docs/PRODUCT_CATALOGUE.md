@@ -34,3 +34,7 @@
 - [ ] Photos approved
 - [ ] Stock and delivery details confirmed
 - [ ] All product claims checked
+
+
+## Publishing
+After approval, copy each product into `products.js`.
